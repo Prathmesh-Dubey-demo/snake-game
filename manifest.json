@@ -1,0 +1,24 @@
+{
+  "id": "snake-game",
+  "name": "snake-game",
+  "version": "1.0.0",
+  "author": "AI",
+  "description": "Classic snake game",
+  "entry": "index.html",
+  "icon": "assets/icons/icon.png",
+  "thumbnail": "assets/icons/thumbnail.png",
+  "cover": "assets/icons/cover.png",
+  "category": "Puzzle",
+  "tags": [
+    "Puzzle",
+    "Board",
+    "Strategy",
+    "Offline"
+  ],
+  "width": 1280,
+  "height": 720,
+  "orientation": "landscape",
+  "fullscreen": true,
+  "offline": true,
+  "minDashboardVersion": "1.0.0"
+}

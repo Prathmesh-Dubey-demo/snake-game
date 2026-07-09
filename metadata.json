@@ -1,0 +1,6 @@
+{
+  "name": "Snake Game",
+  "description": "A premium, modern HTML5 Snake game featuring single player, AI opponents, glassmorphism UI, stats, and achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
